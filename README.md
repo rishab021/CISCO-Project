@@ -40,7 +40,7 @@ DNS Server: 0.0.0.0
 Verified local interface status via Command Prompt using ipconfig.
 
 🔍 Testing & Troubleshooting Observations:
-During testing, accessing http://cisco.srv from the Web Browser on both the Laptop and the PC resulted in the following error:
+During testing, accessing from the Web Browser on both the Laptop and the PC resulted in the following error:
 Host Name Unresolved
 
 Root Cause Analysis:
